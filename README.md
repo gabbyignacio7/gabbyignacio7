@@ -16,5 +16,6 @@ I build AI that holds up in front of regulators, risk teams and auditors. I've w
 | [AI Vendor Risk Scorecard](https://github.com/gabbyignacio7/ai-vendor-risk-scorecard) | Rates a third-party AI vendor against OSFI E-23, OSFI B-10, the EU AI Act and the NIST AI RMF |
 | [Product Delivery Dashboard](https://github.com/gabbyignacio7/product-delivery-dashboard) | One executive view of roadmap, engineering capacity and pipeline that replaced weekly status reporting |
 | [AI Agent ROI Calculator](https://github.com/gabbyignacio7/ai-agent-roi-calculator) | The business case for AI agents in financial operations, per workflow and across a portfolio |
+| [Open Innovation Matcher](https://github.com/gabbyignacio7/open-innovation-matcher) | Matches a development challenge to private-sector solutions with explainable scores, then runs them through gated proof-of-concept pilots to deployment |
 
 [7thfloorventures.com](https://7thfloorventures.com) · gabriel@7thfloorventures.com
