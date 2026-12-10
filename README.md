@@ -14,6 +14,7 @@ I build AI that holds up in front of regulators, risk teams and auditors. I've w
 |---|---|
 | [HMDA/CRA Compliance ETL](https://github.com/gabbyignacio7/hmda-cra-compliance-etl) | Cut a bank's monthly mortgage compliance reporting run from 8 to 10 hours to under 30 minutes |
 | [AI Vendor Risk Scorecard](https://github.com/gabbyignacio7/ai-vendor-risk-scorecard) | Rates a third-party AI vendor against OSFI E-23, OSFI B-10, the EU AI Act and the NIST AI RMF |
+| [GenAI Intake Agent](https://github.com/gabbyignacio7/genai-intake-agent) | One conversation instead of a form per review team: a GenAI request gets its risk tier, each team's conditions and a date to access |
 | [Product Delivery Dashboard](https://github.com/gabbyignacio7/product-delivery-dashboard) | One executive view of roadmap, engineering capacity and pipeline that replaced weekly status reporting |
 | [AI Agent ROI Calculator](https://github.com/gabbyignacio7/ai-agent-roi-calculator) | The business case for AI agents in financial operations, per workflow and across a portfolio |
 | [Open Innovation Matcher](https://github.com/gabbyignacio7/open-innovation-matcher) | Matches a development challenge to private-sector solutions with explainable scores, then runs them through gated proof-of-concept pilots to deployment |
